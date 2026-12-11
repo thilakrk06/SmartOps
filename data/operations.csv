@@ -1,0 +1,10 @@
+
+department,month,revenue,cost
+Sales,Jan,150000,90000
+Sales,Feb,180000,110000
+Marketing,Jan,100000,80000
+Marketing,Feb,120000,85000
+Operations,Jan,200000,140000
+Operations,Feb,190000,150000
+Support,Jan,80000,60000
+Support,Feb,90000,65000
